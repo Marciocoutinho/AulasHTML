@@ -9,6 +9,7 @@
   --brand: #1f5f95;
   --brand-dark: #163f6d;
   --accent: #4a91d0;
+  --primary: #2c78c0;
 }
 
 * {
@@ -22,7 +23,6 @@ html {
 }
 
 body {
-  margin: 0;
   min-height: 100vh;
   font-family:
     Inter,
@@ -43,9 +43,9 @@ img {
 }
 
 header {
-  background: linear-gradient(180deg, var(--brand), #2c78c0 100%);
-  color: #ffffff;
-  padding: 2.2rem 1rem 2.6rem;
+  background: linear-gradient(180deg, var(--brand), var(--primary) 100%);
+  color: var(--surface);
+  padding: 2.2rem 1rem;
   text-align: center;
 }
 
@@ -59,7 +59,7 @@ header p {
   max-width: 720px;
   margin: 0 auto 1.5rem;
   font-size: 1.05rem;
-  color: rgba(255, 255, 255, 0.92);
+  color: var(--surface-strong);
 }
 
 nav {
@@ -84,7 +84,7 @@ nav a {
   padding: 0.85rem 1.2rem;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.18);
-  color: #ffffff;
+  color: var(--surface);
   text-decoration: none;
   font-weight: 600;
   transition:
@@ -94,10 +94,10 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
-  background: #ffffff;
+  background: var(--surface);
   color: var(--brand);
   transform: translateY(-1px);
-  outline: none;
+  outline: none; 
 }
 
 main {
